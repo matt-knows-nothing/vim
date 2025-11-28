@@ -1,0 +1,79 @@
+{
+  "suggest.completionItemKindLabels": {
+    "text": "󰦨",
+    "method": "",
+    "function": "󰊕",
+    "constructor": "",
+    "field": "󰽐",
+    "variable": "󰕝",
+    "class": "",
+    "interface": "",
+    "module": "󰕳",
+    "property": "",
+    "unit": "",
+    "value": "",
+    "enum": "",
+    "keyword": "󰬴",
+    "snippet": "",
+    "color": "",
+    "file": "",
+    "reference": "",
+    "folder": "",
+    "enumMember": "",
+    "constant": "",
+    "struct": "פּ",
+    "event": "",
+    "operator": "",
+    "typeParameter": "",
+    "default": ""
+  },
+  "suggest.noselect": false,
+
+  "diagnostic.virtualText": true,
+  "diagnostic.enableSign": true,
+
+  "coc.preferences.formatOnSave": true,
+  "coc.preferences.formatOnType": true,
+  "rust-analyzer.rustfmt.rangeFormatting.enable": true,
+  "rust-analyzer.formatting.enable": true,
+  "rust-analyzer.rustfmt.overrideCommand": [
+    "/home/matt/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/rustfmt"
+  ],
+
+  "tsserver.enable": true,
+  "css.validate": true,
+  "html.validate.scripts": true,
+  "html.validate.styles": true,
+  "prettier.enable": true,
+
+  "languageserver": {
+    "clangd": {
+      "command": "clangd",
+      "args": [
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed",
+        "--header-insertion=iwyu",
+        "--header-insertion-decorators",
+        "--cross-file-rename=true",
+        "--fallback-style=llvm"
+      ],
+      "rootPatterns": ["compile_commands.json", "compile_flags.txt", ".git"],
+      "filetypes": ["c", "cpp", "objc", "objcpp"]
+    },
+
+    "tailwindcss": {
+      "command": "tailwindcss-language-server",
+      "args": ["--stdio"],
+      "filetypes": ["html", "css", "javascriptreact", "typescriptreact"],
+      "rootPatterns": ["tailwind.config.js", "tailwind.config.ts"]
+    },
+    "bash": {
+      "command": "bash-language-server",
+      "args": ["start"],
+      "filetypes": ["sh", "bash"],
+      "ignoredRootPaths": ["~"]
+    }
+  },
+  "javascript.autoClosingTags": true
+}
